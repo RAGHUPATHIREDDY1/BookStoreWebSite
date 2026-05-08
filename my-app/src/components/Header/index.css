@@ -1,0 +1,11 @@
+.nav-links{
+    display: flex;
+   justify-content: space-evenly;
+    list-style-type: none;
+    margin: 5px;
+    padding: 5px;
+    background-color: skyblue;
+    color:black;
+    text-decoration: none;
+    font-size: 20px;
+}

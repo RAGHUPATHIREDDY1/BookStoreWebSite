@@ -1,0 +1,15 @@
+.book-image{
+    width: 90%;
+    height: 300px;
+    margin-top: 20px;
+}
+.explore-button{
+    margin-top: 20px;
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: skyblue;
+    color: black;
+    border: none;
+    cursor: pointer;
+    border-radius: 15px;
+}
